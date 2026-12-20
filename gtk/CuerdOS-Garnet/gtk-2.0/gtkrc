@@ -599,15 +599,15 @@ style "xfdesktop-icon-view" {
 	XfdesktopIconView::shadow-y-offset = 1
 	XfdesktopIconView::selected-shadow-x-offset = 0
 	XfdesktopIconView::selected-shadow-y-offset = 1
-	XfdesktopIconView::shadow-color = @fg_color
-	XfdesktopIconView::selected-shadow-color = @fg_color
+	XfdesktopIconView::shadow-color = @bg_color
+	XfdesktopIconView::selected-shadow-color = @bg_color
 	XfdesktopIconView::shadow-blur-radius = 2
 	XfdesktopIconView::cell-spacing = 2
 	XfdesktopIconView::cell-padding = 6
 	XfdesktopIconView::cell-text-width-proportion = 1.9
 
-	fg[NORMAL] = @bg_color
-	fg[ACTIVE] = @bg_color
+	fg[NORMAL] = @fg_color
+	fg[ACTIVE] = @fg_color
 
 }
 
