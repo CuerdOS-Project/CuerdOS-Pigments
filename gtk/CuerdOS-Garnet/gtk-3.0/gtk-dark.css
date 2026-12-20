@@ -1,1 +1,7 @@
 @import url("resource:///org/numixproject/gtk/dist/gtk-dark.css");
+
+/* Escritorio Xfce: texto claro, sombra original */
+XfdesktopIconView {
+	color: @theme_text_color;
+}
+
