@@ -1,11 +1,1 @@
 @import url("resource:///org/numixproject/gtk-3.20/dist/gtk.css");
-
-/* Escritorio Xfce: texto claro con halo oscuro */
-XfdesktopIconView {
-	color: @theme_text_color;
-	text-shadow: 0 0 2px @theme_bg_color, 0 1px 3px @theme_bg_color;
-}
-XfdesktopIconView:selected {
-	color: @theme_selected_fg_color;
-}
-
